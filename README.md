@@ -1,0 +1,2 @@
+# -explore-the-relationship-between-trader-performance-and-market-sentiment
+## Project Overview This project analyzes cryptocurrency trading performance in relation to the Crypto Fear &amp; Greed Index. The goal is to understand how different market sentiments (Extreme Fear, Fear, Neutral, Greed, Extreme Greed) correlate with trading outcomes such as Profit and Loss (PnL), win rates, and trading volume. 

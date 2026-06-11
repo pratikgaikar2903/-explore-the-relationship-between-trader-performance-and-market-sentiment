@@ -6,8 +6,10 @@ This project analyzes cryptocurrency trading performance in relation to the Cryp
 ## Data
 The analysis uses two primary datasets:
 
-1.  **`fear_greed_index.csv`**: Contains daily sentiment data, including a timestamp, a numerical 'value' for the index, and a 'classification' (e.g., 'Extreme Fear', 'Greed').
-2.  **`historical_data.csv`**: Contains detailed historical trading records, including execution prices, trade sizes, PnL, timestamps, and coin information.
+1.  **`fear_greed_index.csv`**: Contains daily sentiment data, including a timestamp, a numerical 'value' for the index, and a 'classification' (e.g., 'Extreme Fear', 'Greed'). https://drive.google.com/file/d/1IAfLZwu6rJzyWKgBToqwSmmVYU6VbjVs/view?usp=sharing
+2.  
+3.  **`historical_data.csv`**: Contains detailed historical trading records, including execution prices, trade sizes, PnL, timestamps, and coin information.
+https://drive.google.com/file/d/1PgQC0tO8XN-wqkNyghWc_-mnrYv_nhSf/view?usp=sharing
 
 ## Methodology
 
